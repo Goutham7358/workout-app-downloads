@@ -1,0 +1,373 @@
+{
+  "schema": "goutham-workout-library-v1",
+  "revision": 1,
+  "packs": [
+    {
+      "id": "kettlebell-full-body",
+      "revision": 1,
+      "minAppCode": 6,
+      "title": "Kettlebell Full Body",
+      "description": "35–45 min · hinge, squat, pull, press and carry · one kettlebell and a stable bench.",
+      "instructions": "Replace one demanding gym day with this session at first. Finish the sets of each movement before the next; rest 60–90 seconds, longer if needed. Keep a few good reps in reserve. New to swings? Use the deadlift alternative until a trainer checks your hip hinge. For rows and floor presses, each set includes both sides: record reps per side and kg for the one bell. For carries, alternate hands across four trips (two per side), aiming for 20–30 m per trip; the time field starts at 30 seconds and can be edited to your actual time. Choose loads for control, not speed.",
+      "exercises": [
+        {
+          "id": "swing",
+          "name": "Two-handed kettlebell swing",
+          "primary": "glutes",
+          "equipment": "Kettlebell",
+          "steps": [
+            "First learn a controlled deadlift and hip hinge. Have a trainer check your swing before using it here.",
+            "Hinge back with soft knees; use the hips to move the bell, keeping arms relaxed.",
+            "Finish tall without leaning back. Stop the set when the hinge or control changes."
+          ],
+          "mode": "",
+          "secondary": [
+            "hamstrings",
+            "abdomen"
+          ],
+          "video": "https://www.youtube.com/watch?v=8GpQ66AAKU0"
+        },
+        {
+          "id": "deadlift",
+          "name": "Kettlebell deadlift",
+          "primary": "glutes",
+          "equipment": "Kettlebell",
+          "steps": [
+            "Set the bell between your feet. Hinge and bend the knees enough to take the handle with both hands.",
+            "Brace, push through the floor and stand tall with the bell close. Lower under control; reset each rep."
+          ],
+          "mode": "",
+          "secondary": [
+            "hamstrings",
+            "back"
+          ],
+          "video": "https://www.self.com/story/how-to-use-kettlebells-video"
+        },
+        {
+          "id": "goblet-squat",
+          "name": "Kettlebell goblet squat",
+          "primary": "quads",
+          "equipment": "Kettlebell",
+          "steps": [
+            "Hold a light bell close to your chest. Keep your whole foot planted.",
+            "Sit down between your hips to a comfortable depth; knees follow your toes. Stand with control."
+          ],
+          "mode": "",
+          "secondary": [
+            "glutes",
+            "abdomen"
+          ],
+          "video": "https://www.self.com/story/how-to-use-kettlebells-video"
+        },
+        {
+          "id": "supported-row",
+          "name": "Supported single-arm kettlebell row",
+          "primary": "back",
+          "equipment": "Kettlebell and stable bench",
+          "steps": [
+            "Support the free hand on a sturdy bench and keep your trunk steady.",
+            "Draw the bell towards your hip without twisting; lower slowly. Complete both sides for each set."
+          ],
+          "mode": "",
+          "secondary": [
+            "biceps",
+            "shoulders"
+          ],
+          "video": "https://www.cavemantraining.com/caveman-kettlebells/bent-over-dead-row-versus-hang-row/",
+          "eachSide": true
+        },
+        {
+          "id": "floor-press",
+          "name": "Single-arm kettlebell floor press",
+          "primary": "chest",
+          "equipment": "Kettlebell and mat",
+          "steps": [
+            "Use both hands to position a light bell safely while lying with knees bent.",
+            "Keep your wrist stacked and upper arm at a comfortable angle; press, then lower until the upper arm gently meets the floor.",
+            "Complete both sides. Use both hands to bring the bell down safely."
+          ],
+          "mode": "",
+          "secondary": [
+            "triceps",
+            "shoulders"
+          ],
+          "video": "https://www.youtube.com/watch?v=zGqkWqza2z8",
+          "eachSide": true
+        },
+        {
+          "id": "suitcase-carry",
+          "name": "Kettlebell suitcase carry",
+          "primary": "obliques",
+          "equipment": "Kettlebell and clear carry lane",
+          "steps": [
+            "Pick up the bell with a controlled hinge. Walk tall with short steady steps; avoid leaning to one side.",
+            "Carry 20–30 m, set it down with control, then change hands. Four trips total gives two per side. Log actual time per trip."
+          ],
+          "mode": "time",
+          "secondary": [
+            "forearm",
+            "abdomen"
+          ],
+          "video": "https://vimeo.com/731202505"
+        }
+      ],
+      "workout": [
+        {
+          "exercise": "swing",
+          "sets": 3,
+          "rest": 75,
+          "target": "3 × 10 · rest 60–90s · deadlift alternative while learning",
+          "reps": 10,
+          "alternatives": [
+            "deadlift"
+          ]
+        },
+        {
+          "exercise": "goblet-squat",
+          "sets": 2,
+          "rest": 75,
+          "target": "2 × 8–10 · rest 60–90s",
+          "reps": 8
+        },
+        {
+          "exercise": "supported-row",
+          "sets": 2,
+          "rest": 75,
+          "target": "2 × 10 each side · record reps per side",
+          "reps": 10
+        },
+        {
+          "exercise": "floor-press",
+          "sets": 2,
+          "rest": 75,
+          "target": "2 × 8–10 each side · record reps per side",
+          "reps": 8
+        },
+        {
+          "exercise": "suitcase-carry",
+          "sets": 4,
+          "rest": 75,
+          "target": "2 trips × 20–30 m each side · alternate hands · log actual time",
+          "seconds": 30
+        }
+      ],
+      "warmup": [
+        {
+          "name": "Easy walk or cycle",
+          "amount": "3 min",
+          "cue": "Start gently and gradually become warmer."
+        },
+        {
+          "name": "Unloaded hip hinge and bodyweight squat",
+          "amount": "1 min",
+          "cue": "Rehearse controlled range without fatigue."
+        },
+        {
+          "name": "Light deadlift, row and press rehearsal",
+          "amount": "2–4 min",
+          "cue": "Use a light bell. Rehearse each side; add rest as needed before the working sets."
+        }
+      ],
+      "cooldown": [
+        {
+          "name": "Slow walk",
+          "amount": "3 min",
+          "cue": "Gradually reduce pace and let breathing settle."
+        },
+        {
+          "name": "Gentle calf, thigh and chest stretches",
+          "amount": "About 2 min total",
+          "cue": "Hold each comfortable stretch for 15–20 seconds per side. Keep support nearby and do not bounce."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AHA: warm up and cool down",
+          "url": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down"
+        },
+        {
+          "label": "NHS: stretches after exercise",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/"
+        },
+        {
+          "label": "ACE: kettlebell technique and progression",
+          "url": "https://www.acefitness.org/continuing-education/certified/october-2018/7097/women-and-kettlebells-better-together/"
+        }
+      ]
+    },
+    {
+      "id": "bodyweight-hiit",
+      "revision": 1,
+      "minAppCode": 6,
+      "title": "Bodyweight HIIT",
+      "description": "About 21 min · five movements, two rounds · no jumping required.",
+      "instructions": "Warm up for 5 minutes, then start the interval timer. Do all five movements in order: 20 seconds of controlled brisk work, then 40 seconds recovery. Repeat for two rounds with one extra minute after round 1. The circuit is 11 minutes, plus a 5-second ready countdown. Cool down for 5 minutes afterwards. Use the easier options when needed; stop an interval when form deteriorates. Begin with manageable effort and build gradually. Replace a demanding workout rather than adding this on top of it.",
+      "exercises": [
+        {
+          "id": "push-up",
+          "name": "Push-ups",
+          "primary": "chest",
+          "equipment": "Bodyweight and optional stable bench",
+          "steps": [
+            "Keep your body in one line and hands at a comfortable width. Lower with control and press away.",
+            "Easier: place hands on a stable bench. Use a height that allows steady breathing and control."
+          ],
+          "mode": "time",
+          "secondary": [
+            "triceps",
+            "abdomen"
+          ],
+          "video": "https://www.youtube.com/watch?v=WDIpL0pjun0"
+        },
+        {
+          "id": "squat",
+          "name": "Bodyweight squats",
+          "primary": "quads",
+          "equipment": "Bodyweight",
+          "steps": [
+            "Stand with a comfortable stance. Bend at hips and knees with feet flat; rise with control.",
+            "Use a smaller comfortable range or light hand support if needed. No jumps."
+          ],
+          "mode": "time",
+          "secondary": [
+            "glutes"
+          ],
+          "video": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+        },
+        {
+          "id": "march",
+          "name": "Fast marching with knee raises",
+          "primary": "quads",
+          "equipment": "Bodyweight",
+          "steps": [
+            "March in place, alternating knees and gently swinging arms. Keep steps quiet.",
+            "Choose a knee height and pace you can control. Slow down or use support as needed."
+          ],
+          "mode": "time",
+          "secondary": [
+            "abdomen",
+            "calves"
+          ],
+          "video": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/"
+        },
+        {
+          "id": "mountain-climber",
+          "name": "Mountain climbers",
+          "primary": "abdomen",
+          "equipment": "Bodyweight and optional stable bench",
+          "steps": [
+            "With hands under shoulders, brace and bring one knee forward at a time without letting your hips bounce.",
+            "Easier: place hands on a stable bench and step slowly instead of running."
+          ],
+          "mode": "time",
+          "secondary": [
+            "shoulders",
+            "quads"
+          ],
+          "video": "https://www.acefitness.org/resources/everyone/exercise-library/258/mountain-climbers/"
+        },
+        {
+          "id": "reverse-lunge",
+          "name": "Alternating reverse lunges",
+          "primary": "quads",
+          "equipment": "Bodyweight and optional support",
+          "steps": [
+            "Step one foot back, bend to a comfortable depth and return. Alternate sides.",
+            "Use a rail or stable support and shorter steps if needed. The demo adds a balance finish; skip that finish for this routine."
+          ],
+          "mode": "time",
+          "secondary": [
+            "glutes"
+          ],
+          "video": "https://www.youtube.com/watch?v=lKhZvT_NkOs"
+        }
+      ],
+      "workout": [
+        {
+          "exercise": "push-up",
+          "sets": 2,
+          "rest": 40,
+          "target": "2 rounds · 20s work + 40s recovery",
+          "seconds": 20
+        },
+        {
+          "exercise": "squat",
+          "sets": 2,
+          "rest": 40,
+          "target": "2 rounds · 20s work + 40s recovery",
+          "seconds": 20
+        },
+        {
+          "exercise": "march",
+          "sets": 2,
+          "rest": 40,
+          "target": "2 rounds · 20s work + 40s recovery",
+          "seconds": 20
+        },
+        {
+          "exercise": "mountain-climber",
+          "sets": 2,
+          "rest": 40,
+          "target": "2 rounds · 20s work + 40s recovery",
+          "seconds": 20
+        },
+        {
+          "exercise": "reverse-lunge",
+          "sets": 2,
+          "rest": 40,
+          "target": "2 rounds · 20s work + 40s recovery",
+          "seconds": 20
+        }
+      ],
+      "circuit": {
+        "rounds": 2,
+        "work": 20,
+        "rest": 40,
+        "roundRest": 60
+      },
+      "warmup": [
+        {
+          "name": "Easy march",
+          "amount": "2 min",
+          "cue": "Start slowly and gradually pick up the pace."
+        },
+        {
+          "name": "Shoulder circles and comfortable side steps",
+          "amount": "1 min",
+          "cue": "Move smoothly without forcing range."
+        },
+        {
+          "name": "Movement rehearsal",
+          "amount": "2 min",
+          "cue": "Practise a few supported squats, incline push-ups and short reverse steps. Finish with gentle marching."
+        }
+      ],
+      "cooldown": [
+        {
+          "name": "Gradually slower walk or march",
+          "amount": "3 min",
+          "cue": "Let your breathing settle rather than stopping abruptly."
+        },
+        {
+          "name": "Gentle calf, thigh and chest stretches",
+          "amount": "About 2 min total",
+          "cue": "Use support. Hold a mild stretch 15–20 seconds per side without bouncing."
+        }
+      ],
+      "sources": [
+        {
+          "label": "AHA: warm up and cool down",
+          "url": "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down"
+        },
+        {
+          "label": "NHS: stretches after exercise",
+          "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/"
+        },
+        {
+          "label": "ACE: designing interval workouts",
+          "url": "https://www.acefitness.org/continuing-education/certified/may-2021/7844/how-to-use-the-ace-ift-model-to-design-effective-hiit-workouts/"
+        }
+      ]
+    }
+  ]
+}
